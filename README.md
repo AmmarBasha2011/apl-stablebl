@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة stablebl للغة APL
 
 خوارزميات التعلم المعزز. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stable_baselines3`.
